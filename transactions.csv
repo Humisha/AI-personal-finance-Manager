@@ -1,0 +1,124 @@
+date,type,category,description,amount
+2026-06-01,Income,Salary,Monthly salary,30000.0
+2026-06-03,Expense,Food,Grocery,408.0
+2026-06-03,Expense,Bills,Rent,6000.0
+2026-06-04,Expense,Food,Cafe,246.0
+2026-06-05,Expense,Bills,Electricity bill,626.0
+2026-06-06,Expense,Food,Swiggy order,274.0
+2026-06-07,Expense,Entertainment,Netflix subscription,649.0
+2026-06-08,Expense,Entertainment,Spotify subscription,119.0
+2026-06-11,Expense,Food,Cafe,281.0
+2026-06-12,Expense,Food,Zomato order,164.0
+2026-06-14,Expense,Food,Zomato order,147.0
+2026-06-18,Expense,Food,Zomato order,240.0
+2026-06-18,Expense,Transport,Uber ride,237.0
+2026-06-19,Expense,Transport,Petrol,57.0
+2026-06-20,Expense,Shopping,Amazon purchase,1256.0
+2026-06-20,Expense,Food,Cafe,269.0
+2026-06-24,Expense,Transport,Metro,111.0
+2026-06-24,Expense,Food,Swiggy order,338.0
+2026-06-26,Expense,Food,Cafe,318.0
+2026-06-27,Expense,Food,Grocery,361.0
+2026-06-27,Expense,Transport,Petrol,272.0
+2026-07-01,Income,Salary,Monthly salary,30000.0
+2026-07-02,Expense,Food,Grocery,137.0
+2026-07-03,Expense,Bills,Rent,6000.0
+2026-07-03,Expense,Transport,Uber ride,239.0
+2026-07-04,Expense,Food,Grocery,256.0
+2026-07-05,Expense,Bills,Electricity bill,827.0
+2026-07-07,Expense,Entertainment,Netflix subscription,649.0
+2026-07-07,Expense,Transport,Petrol,214.0
+2026-07-08,Expense,Entertainment,Spotify subscription,119.0
+2026-07-10,Expense,Food,Zomato order,264.0
+2026-07-11,Expense,Food,Swiggy order,253.0
+2026-07-12,Expense,Food,Zomato order,415.0
+2026-07-21,Expense,Food,Zomato order,437.0
+2026-07-21,Expense,Food,Grocery,421.0
+2026-07-22,Expense,Food,Swiggy order,251.0
+2026-07-23,Expense,Transport,Petrol,222.0
+2026-07-23,Expense,Transport,Petrol,249.0
+2026-07-23,Expense,Shopping,Amazon purchase,826.0
+2026-07-26,Expense,Transport,Petrol,81.0
+2026-08-01,Income,Salary,Monthly salary,30000.0
+2026-08-03,Expense,Bills,Rent,6000.0
+2026-08-04,Expense,Food,Cafe,153.0
+2026-08-04,Expense,Food,Swiggy order,122.0
+2026-08-05,Expense,Bills,Electricity bill,869.0
+2026-08-07,Expense,Food,Grocery,315.0
+2026-08-07,Expense,Entertainment,Netflix subscription,649.0
+2026-08-08,Expense,Entertainment,Spotify subscription,119.0
+2026-08-12,Expense,Food,Grocery,322.0
+2026-08-13,Expense,Food,Grocery,182.0
+2026-08-14,Expense,Food,Grocery,93.0
+2026-08-16,Expense,Transport,Metro,119.0
+2026-08-16,Expense,Transport,Petrol,63.0
+2026-08-16,Expense,Shopping,Amazon purchase,1481.0
+2026-08-17,Expense,Transport,Uber ride,130.0
+2026-08-21,Expense,Transport,Petrol,205.0
+2026-08-22,Expense,Food,Cafe,325.0
+2026-08-22,Expense,Food,Swiggy order,374.0
+2026-08-22,Expense,Food,Grocery,249.0
+2026-08-24,Expense,Transport,Petrol,60.0
+2026-09-01,Expense,Food,Swiggy order,384.0
+2026-09-01,Income,Salary,Monthly salary,30000.0
+2026-09-02,Expense,Food,Cafe,184.0
+2026-09-03,Expense,Transport,Metro,227.0
+2026-09-03,Expense,Bills,Rent,6000.0
+2026-09-05,Expense,Bills,Electricity bill,664.0
+2026-09-05,Expense,Transport,Metro,170.0
+2026-09-05,Expense,Food,Zomato order,88.0
+2026-09-07,Expense,Entertainment,Netflix subscription,649.0
+2026-09-08,Expense,Entertainment,Spotify subscription,119.0
+2026-09-12,Expense,Food,Cafe,198.0
+2026-09-12,Expense,Food,Cafe,395.0
+2026-09-14,Expense,Food,Cafe,448.0
+2026-09-18,Expense,Food,Swiggy order,286.0
+2026-09-18,Expense,Food,Zomato order,230.0
+2026-09-19,Expense,Transport,Petrol,226.0
+2026-09-20,Expense,Shopping,Amazon purchase,945.0
+2026-09-25,Expense,Food,Zomato order,240.0
+2026-09-26,Expense,Transport,Uber ride,169.0
+2026-10-01,Income,Salary,Monthly salary,30000.0
+2026-10-03,Expense,Bills,Rent,6000.0
+2026-10-05,Expense,Bills,Electricity bill,733.0
+2026-10-07,Expense,Entertainment,Netflix subscription,649.0
+2026-10-08,Expense,Transport,Uber ride,65.0
+2026-10-08,Expense,Food,Cafe,438.0
+2026-10-08,Expense,Food,Cafe,176.0
+2026-10-08,Expense,Entertainment,Spotify subscription,119.0
+2026-10-10,Expense,Food,Cafe,112.0
+2026-10-10,Expense,Food,Swiggy order,205.0
+2026-10-11,Expense,Food,Swiggy order,191.0
+2026-10-13,Expense,Transport,Metro,92.0
+2026-10-13,Expense,Transport,Metro,73.0
+2026-10-14,Expense,Food,Grocery,249.0
+2026-10-16,Expense,Transport,Petrol,85.0
+2026-10-16,Expense,Shopping,Amazon purchase,1342.0
+2026-10-19,Expense,Food,Grocery,304.0
+2026-10-20,Expense,Transport,Uber ride,250.0
+2026-10-22,Expense,Transport,Petrol,231.0
+2026-10-26,Expense,Food,Zomato order,416.0
+2026-11-01,Income,Salary,Monthly salary,30000.0
+2026-11-01,Expense,Transport,Uber ride,289.0
+2026-11-02,Expense,Food,Swiggy order,262.0
+2026-11-03,Expense,Bills,Rent,6000.0
+2026-11-04,Expense,Food,Grocery,115.0
+2026-11-04,Expense,Food,Grocery,118.0
+2026-11-05,Expense,Bills,Electricity bill,605.0
+2026-11-05,Expense,Food,Zomato order,422.0
+2026-11-05,Expense,Food,Grocery,373.0
+2026-11-06,Expense,Food,Zomato order,324.0
+2026-11-07,Expense,Entertainment,Netflix subscription,649.0
+2026-11-08,Expense,Transport,Petrol,214.0
+2026-11-08,Expense,Entertainment,Spotify subscription,119.0
+2026-11-12,Expense,Food,Zomato order,312.0
+2026-11-12,Expense,Transport,Petrol,161.0
+2026-11-14,Expense,Food,Grocery,325.0
+2026-11-17,Expense,Transport,Petrol,116.0
+2026-11-17,Expense,Shopping,Amazon purchase,885.0
+2026-11-18,Expense,Food,Grocery,111.0
+2026-11-21,Expense,Food,Zomato order,371.0
+2026-11-22,Expense,Transport,Uber ride,61.0
+2026-11-24,Expense,Shopping,Flipkart sale impulse buy,6200.0
+2026-11-27,Expense,Food,Grocery,245.0
+2026-11-27,Expense,Food,swiggy,300.0
