@@ -1,0 +1,14 @@
+# Virtual Environment
+venv/
+.dist/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Local Database & Secrets
+finance.db
+.streamlit/secrets.toml
+
+# Model outputs / temporary files
+model_outputs/
